@@ -1,0 +1,32 @@
+InstaShop-Bot/
+├── frontend/
+│   ├── app/
+│   │   ├── api/
+│   │   │   └── auth/
+│   │   │       └── [...nextauth]/
+│   │   │           └── route.js
+│   │   ├── dashboard/
+│   │   │   └── page.js
+│   │   ├── layout.js
+│   │   └── page.js
+│   ├── components/
+│   │   └── ReelTestForm.js
+│   ├── lib/
+│   │   └── supabase.js
+│   ├── public/
+│   ├── .env.local
+│   ├── next.config.js
+│   └── package.json
+├── backend/
+│   ├── index.js
+│   ├── routes/
+│   │   └── webhook.js
+│   ├── utils/
+│   │   └── supabase.js
+│   ├── .env
+│   └── package.json
+├── supabase_schema.sql
+├── vercel.json
+├── .gitignore
+├── README.md
+└── package.json (root)
